@@ -1,21 +1,23 @@
 # MediaBuyingLab public website
 
-Static site (HTML + CSS, no build, no external requests) for GitHub Pages.
+Static site (HTML + CSS, no build, no external requests).
 Pages: index, features, integrations, privacy, terms, contact.
 
-## Before publishing, replace the placeholders
+Live at https://karsonoss.github.io/ from the public repository
+KARSONoss/karsonoss.github.io (branch main, GitHub Pages from the root).
+That repository holds only the contents of this folder; the MediaBuyingLab
+code stays private.
 
-Search for `[` in the HTML files. Placeholders are highlighted in yellow on the page:
+## Placeholders to fill before the TikTok developer application
 
 - `[CONTACT EMAIL]` in privacy.html, terms.html, contact.html
-- `[OPERATOR NAME / LEGAL ENTITY]` and `[COUNTRY]` in privacy.html, terms.html, contact.html
+- `[OPERATOR NAME / LEGAL ENTITY]` and `[COUNTRY]` in the same pages
 
-After replacing, remove the yellow `ph` styling by deleting the `<span class="ph">` wrappers.
+Replace the whole `<span class="ph">[...]</span>` with the plain value.
 
-## Publish
+## Update the live site
 
-1. Merge this folder and `.github/workflows/pages.yml` into `main` and push.
-2. GitHub repo, Settings, Pages, Source: "GitHub Actions".
-3. The site appears at https://karsonoss.github.io/MediaBuyingLab/ (the repository must be public on a free plan).
+Commit changes here, then publish this folder as the root of the public repo:
 
-Only the `site/` folder is published; the rest of the repository is not part of the site.
+    git commit-tree <commit>:site -p <current public main> ...
+    git push https://github.com/KARSONoss/karsonoss.github.io.git <branch>:main
