@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Ads Lab</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-platform="meta">
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true"></span><a style="color:inherit" href="../">← Studio</a> <b>Ads Lab</b><span class="by">MediaBuyingLab · ConcertBoost</span></div>
+  <nav class="plats scroll" id="plats" aria-label="Platforms"></nav>
+  <div class="topr">
+    <button class="pill" id="simPill" type="button" aria-label="Simulation status"><i class="dot"></i><span id="simPillText">Simulations</span></button>
+    <div class="seg" role="group" aria-label="Content language"><button type="button" id="langEn" aria-pressed="true">EN</button><button type="button" id="langRu" aria-pressed="false">RU</button></div>
+  </div>
+</header>
+<nav class="views" aria-label="Views">
+  <button type="button" data-view="setup" aria-current="page">Campaign setup</button>
+  <button type="button" data-view="plan">Budget by goal</button>
+  <button type="button" data-view="reports">Reports</button>
+  <button type="button" data-view="sims">Simulations</button>
+  <button type="button" data-view="about">How it works</button>
+</nav>
+<main id="main">
+  <section id="setup" class="view">
+    <aside class="tree" id="tree" aria-label="Campaign structure"></aside>
+    <div class="form" id="form"></div>
+    <aside class="results" id="results" aria-label="Estimated results"></aside>
+  </section>
+  <section id="plan" class="view" hidden></section>
+  <section id="reports" class="view" hidden></section>
+  <section id="sims" class="view" hidden></section>
+  <section id="about" class="view" hidden></section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<p class="loading" id="loading">Loading 333 settings and simulation data…</p>
+<script type="module" src="app.js"></script>
+</body>
+</html>
